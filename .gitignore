@@ -1,0 +1,16 @@
+# Student dissertations are private and never enter this repository.
+# Each case is its own local git repository under cases/<name>/, with no remote.
+cases/*
+!cases/.gitkeep
+
+__pycache__/
+*.pyc
+.claude/settings.local.json
+
+# Per-machine facts, not shared.
+CLAUDE.local.md
+
+# Records of the course project this method came from. Kept locally for
+# background; nothing in the pipeline depends on them. Remove this line to
+# share them too.
+.claude/reference/source-project-records/

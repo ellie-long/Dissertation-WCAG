@@ -1,0 +1,2 @@
+# Never convert line endings: fixtures and tools must stay byte-stable.
+* -text

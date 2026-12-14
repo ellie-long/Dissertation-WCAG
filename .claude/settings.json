@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(/cases/*/approved/**)",
+      "Edit(/cases/*/working/**)"
+    ]
+  }
+}

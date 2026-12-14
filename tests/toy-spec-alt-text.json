@@ -1,0 +1,14 @@
+{
+  "kind": "edit",
+  "category": "alt-text",
+  "chapter": "01",
+  "file": "chapters/intro.tex",
+  "old": "\\includegraphics[width=0.6\\textwidth]{chapters/plot.png}",
+  "new": "\\includegraphics[width=0.6\\textwidth,alt={Line plot of two straight trends against frequency. The signal rises from lower left to upper right; the background falls from upper left to lower right; they cross at the middle of the range.}]{chapters/plot.png}",
+  "sc": "1.1.1",
+  "why": "A screen reader cannot see the plot; this description is read aloud in its place.",
+  "where": "Figure 1.1",
+  "visible": "none",
+  "student_check": "Confirm the description says what the plot shows and nothing it does not.",
+  "agent": "test"
+}
